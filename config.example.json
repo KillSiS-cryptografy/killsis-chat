@@ -1,0 +1,15 @@
+{
+  "relay_host": "127.0.0.1",
+  "relay_port": 7788,
+  "data_dir": "data",
+  "queue_dir": "queue",
+  "queue_ttl_hours": 168,
+  "max_envelope_bytes": 262144,
+  "pad_buckets": [256, 1024, 4096, 16384],
+  "rekey_every": 50,
+  "scrypt_n": 32768,
+  "scrypt_r": 8,
+  "scrypt_p": 1,
+  "history_enabled": true,
+  "recv_timeout": 5
+}
